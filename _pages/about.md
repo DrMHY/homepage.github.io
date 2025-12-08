@@ -113,7 +113,7 @@ His research interest includes strategic management and engineering management, 
 - Lin, H. Zeng, S.X.* Ma, H.Y. (2016). China: Water scheme acts as ecological buffer. *Nature*, 529(7586), 283-283.
   
 ## Conference Papers & Invited Presentations
-- Fang, X. Ma, H.Y. The impact of AI learning on college students’ techno-anxiety. *The 20th International Conference on Science, Technology and Education Policy*, Hangzhou, 2025.
+- Ma, H.Y. An antomy of college students’ techno-anxiety in the context of AI learning. *The 20th International Conference on Science, Technology and Education Policy*, Hangzhou, 2025.
 - Ma, H.Y. Wang, Y.F. Chen, H.Q.* Independent boards and corporate green innovation: A cross-national meta-analysis. *Annual Meeting of the Academy of Management*, Copenhagen, 2025.
 - Ma, H.Y. Wu, D.R. Kong, Z.J.* Disasters and foreigness in public-private partnership infrastructure projects. *Annual Conference of Engineering Management Branch, MSE Society of China*, Xi'an, 2025.
 - Wang, S.S. Chen, Y.D.* Zhang, Z.Y. Ma, H.Y. Managing megaproject external stakeholders through analyzing posting patterns on social media. *Annual Conference of Chinese Acacdemy of Management*, Suzhou, 2024.
