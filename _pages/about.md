@@ -71,6 +71,7 @@ His research interest includes strategic management and engineering management, 
   
 # <font color="#00066">📝 RESEARCH</font><br />
 ## Journal Articles
+- Li, L. Wan, M.Q. Wang, S.Q. Zeng, S.X.* Ma, H.Y. Yuan, M.Q. (2026). Collaborative network for green innovation in mega infrastructure projects: insights from China. *International Journal of Managing Projects in Business*, forthcoming.
 - Ma, H.Y. Kong, Z.J. Liu, D. Zeng, R.C.* (2025). Public responses to operator information disclosure in urban infrastructure accidents. *Journal of Management in Engineering*, 41(4) 04025015.
 - Zou, H.L. Qi, G.Y.* Ma, H.Y. (2025). Still dare to be different? Peers’ CSR engagement and analysts’ response to focal firms’ CSR strategies. *Corporate Social Responsibility and Environmental Management*, 32(2), 1583-1604.
 - Li, L. Wang, S.Q. Zeng, S.X.* Ma, H.Y. Zheng, R.Y. (2025) Unveiling the social responsibility factors driving new infrastructure construction. Engineering, Construction and Architectural Management, 32(4), 2272-2298.
@@ -107,6 +108,7 @@ His research interest includes strategic management and engineering management, 
 - Wei, Q.M. Lin, H.* Jiang, W. Ma, H.Y. (2017). The empirical study on the health effects of rural water treatment projects: An econometric analysis based on provincial spatial panel data. *Journal of Systems and Management* (系统管理学报, a Chinese journal), 26(4), 648-655.
   
 ## Books
+- Ma, H.Y. Lv, K.J. Feng, K. (2026). Multinational Enterprises’ Participation and External Stakeholder Management in Megaprojects. *External Stakeholder Management in Projects* (Chapter 10, pp. 196-212). Routledge.
 - Zeng, S.X. Lin, H. Ma, H.Y. (2018). *Social Responsibility of Mega Infrastructure Projects* (重大基础设施工程社会责任, in Chinese). Science Press, Beijing.
   
 ## Non-refereed Publication
