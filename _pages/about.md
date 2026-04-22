@@ -107,7 +107,7 @@ His research interest includes strategic management and engineering management, 
 - Wang, L.Q. Ma, H.Y.* Sun, D.X. Yu, B.J. (2018). Financial risk of PPP projects: The moderating effects of financing structure and institutional environment. *Journal of Systems and Management* (系统管理学报, a Chinese journal), 27(1), 83-92.
 - Wei, Q.M. Lin, H.* Jiang, W. Ma, H.Y. (2017). The empirical study on the health effects of rural water treatment projects: An econometric analysis based on provincial spatial panel data. *Journal of Systems and Management* (系统管理学报, a Chinese journal), 26(4), 648-655.
   
-## Books
+## Books & Chapters
 - Ma, H.Y. Lv, K.J. Feng, K. (2026). Multinational Enterprises’ Participation and External Stakeholder Management in Megaprojects. *External Stakeholder Management in Projects* (Chapter 10, pp. 196-212). Routledge.
 - Zeng, S.X. Lin, H. Ma, H.Y. (2018). *Social Responsibility of Mega Infrastructure Projects* (重大基础设施工程社会责任, in Chinese). Science Press, Beijing.
   
