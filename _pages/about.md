@@ -50,15 +50,15 @@ His research interest includes strategic management and engineering management, 
   - BE in Mechanical Engineering & Automation (advisor: [Prof. Sun Jin](https://me.sjtu.edu.cn/teacher_directory1/jinsun.html)), 2005-2009  
   
 ## Services  
-- Deputy Head, Department of Business Administration, SILC, Shanghai University, 2022-  
-- Committee, Engineering Management Branch, Society of Management Science and Engineering of China, 2023-
-- Committee, Shanghai Systems Engineering Society of China, 2021-  
-- Committee, SILC Youth Teacher Sodality, Shanghai University, 2021-
-- Editorial Board, *Humanities & Social Sciences Communications*, 2025-
-- Special Corresponding Expert (Construction Engineering & Intelligent Construction): *Engineering Management*, 2025-
-- Guest Associated Editor: *Engineering Management*, 2018-2019
-- Area Editor (Sustainable Development): *Shanghai Management Science* (上海管理科学, a Chinese journal), 2026-
-- Editorial Board (Youth Member): *Project Management Technology* (项目管理技术, a Chinese journal), 2024-  
+- Deputy Head (2022-), Department of Business Administration, SILC, Shanghai University
+- Committee (2023-), Engineering Management Branch, Society of Management Science and Engineering of China
+- Committee (2021-), Shanghai Systems Engineering Society of China  
+- Vice President (2026-)/Committee (2021-), SILC Youth Teacher Sodality, Shanghai University
+- Editorial Board (2025-), *Humanities & Social Sciences Communications*, 
+- Special Corresponding Expert (2025-, in Construction Engineering & Intelligent Construction): *Engineering Management*
+- Guest Associated Editor (2018-2019): *Engineering Management*
+- Area Editor (2026-, Sustainable Development): *Shanghai Management Science* (上海管理科学, a Chinese journal)
+- Editorial Board (2024-, Youth Member): *Project Management Technology* (项目管理技术, a Chinese journal)  
 - Ad hoc reviewer for: *Academy of International Business Annual Meeting, Academy of Management Annual Meeting, Business Strategy and the Environment, Chinese Management Studies, Construction Management and Economics, Corporate Social Responsibility and Environmental Management, Engineering Construction and Architectural Management, Environmental Impact Assessment Review, Frontiers of Engineering Management, IEEE Transactions on Engineering Management, International Journal of Project Management, Journal of Construction Engineering and Management, Journal of Environmental Planning and Management, Journal of Management in Engineering, Journal of Product Innovation Management, Journal of Systems and Management* (系统管理学报, a Chinese journal)*, Management and Organization Review, Management Decision, Management Review* (管理评论, a Chinese journal)*, Plos One, Research Policy, Scientific Reports, Strategic Entrepreneurship Journal, Sustainable Development*  
   
 ## Other Experience  
