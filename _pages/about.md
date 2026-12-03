@@ -200,6 +200,7 @@ His research interest includes strategic management and engineering management, 
 
 
 # <font color="#00066">🎖 HONORS & AWARDS</font><br />
+- Grand Prize of the Shanghai Municipal Teaching Achievement Award (2026)
 - Outstanding Reviewer (JME, 2024)
 - Second Prize for Shanghai Municipality for the Decision-Making Consultation Research Achievements (Gov. of Shanghai, 2023). 
 - Excellent Undergraduate Thesis Advisor (SHU, 2025/2024/2023/2022).
