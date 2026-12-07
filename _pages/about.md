@@ -192,7 +192,7 @@ His research interest includes strategic management and engineering management, 
 - UTS-PhD: Zijiong Kong (2024-)
 - SHU-MSc: Miao Wu (2025-), Xingxing Xu (2025-), Pengyi Ye (2024-), Yifei Wang (2023-), Yang Sun (2023-), Dongrong Wu (2023-), Yuning Guo (2022-2025), Yaxin Xie (2022-2025), Zijiong Kong (2021-2024), Yao Lin (2021-2024), Jingjie Zou (2019-2024)
 - SHU-MPAcc: Rui Meng (2025-), Yanwen Pang (2022-2024), Yiling Wu (2022-2024) 
-- UTS-MEM: Hongtao Fu (2023-2025), Mingjun Gong (2023-2025), Sifan Wang (2023-2025), Yang Cao (2022-2024), Changning Shan (2022-2024), Yang Ma (2022-2024), Chengcheng Xu (2022-2024), Liejia Yang (2022-2024), Zhaosheng Zhu (2022-2024), Siyi Ji (2021-2023), Qifeng Jin (2021-2023), Xuejun Shen (2021-2023), Yiqing Weng (2021-2023), Shifan Gu (2020-2022), Siyang Xie (2020-2022)
+- UTS-MEM: Zhenyu Liu (2025-2026), Zhijie Huang (2025-2026), Hongtao Fu (2023-2025), Mingjun Gong (2023-2025), Sifan Wang (2023-2025), Yang Cao (2022-2024), Changning Shan (2022-2024), Yang Ma (2022-2024), Chengcheng Xu (2022-2024), Liejia Yang (2022-2024), Zhaosheng Zhu (2022-2024), Siyi Ji (2021-2023), Qifeng Jin (2021-2023), Xuejun Shen (2021-2023), Yiqing Weng (2021-2023), Shifan Gu (2020-2022), Siyang Xie (2020-2022)
 - Outstanding Graduate of Shanghai: Zijiong Kong (2024), Yuyan Yao (2024)
 - Outstanding Bachelor's Thesis of SHU: Yue Wang (2025), Yuyan Yao (2024), Jie Lei (2023), Yuqian Zhou (2022)
 <br />
@@ -203,7 +203,7 @@ His research interest includes strategic management and engineering management, 
 - Grand Prize of the Shanghai Municipal Teaching Achievement Award (2026)
 - Outstanding Reviewer (JME, 2024)
 - Second Prize for Shanghai Municipality for the Decision-Making Consultation Research Achievements (Gov. of Shanghai, 2023). 
-- Excellent Undergraduate Thesis Advisor (SHU, 2025/2024/2023/2022).
+- Excellent Undergraduate Thesis Advisor (SHU, 2026/2025/2024/2023/2022).
 - Outstanding Contribution Award (SHU, 2023/2022).
 - Research Achievement Award (SHU-SILC, 2022).
 - Choi Koon-Shum Outstanding Young Teacher (SHU, 2021).
