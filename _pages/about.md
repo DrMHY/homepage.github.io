@@ -54,7 +54,7 @@ His research interest includes strategic management and engineering management, 
 - Committee (2023-), Engineering Management Branch, Society of Management Science and Engineering of China
 - Committee (2021-), Shanghai Systems Engineering Society of China  
 - Vice President (2026-)/Committee (2021-), SILC Youth Teacher Sodality, Shanghai University
-- Editorial Board (2025-), *Humanities & Social Sciences Communications*, 
+- Editorial Board (2025-), *Humanities & Social Sciences Communications* 
 - Special Corresponding Expert (2025-, in Construction Engineering & Intelligent Construction): *Engineering Management*
 - Guest Associated Editor (2018-2019): *Engineering Management*
 - Area Editor (2026-, Sustainable Development): *Shanghai Management Science* (上海管理科学, a Chinese journal)
